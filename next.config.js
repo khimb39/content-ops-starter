@@ -7,6 +7,10 @@ const nextConfig = {
     },
     trailingSlash: true,
     reactStrictMode: true,
+    // /account is rendered on request and reads the header and footer from content/
+    outputFileTracingIncludes: {
+        '/account': ['./content/**/*']
+    },
     allowedDevOrigins: [
         '192.168.1.84'
     ]

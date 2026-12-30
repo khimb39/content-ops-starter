@@ -12,6 +12,7 @@ Netlify starter that's made for customization with a flexible content model, com
 - [Develop with Netlify Visual Editor Locally](#develop-with-netlify-visual-editor-locally)
 - [Building for production](#building-for-production)
 - [Setting Up Algolia Search](#setting-up-algolia-search)
+- [Setting Up Login](#setting-up-login)
 - [Next Steps](#next-steps)
 - [Support](#support)
 
@@ -61,6 +62,12 @@ This starter includes Algolia search integration. To set it up:
    - `NEXT_PUBLIC_ALGOLIA_APP_ID` - Your Algolia application ID
    - `NEXT_PUBLIC_ALGOLIA_SEARCH_API_KEY` - Your Algolia search-only API key
    - `NEXT_PUBLIC_ALGOLIA_INDEX_NAME` - Your index name
+
+## Setting Up Login
+
+`/login` and `/account` use [Netlify Identity](https://docs.netlify.com/manage/security/secure-access-to-sites/identity/get-started/). Enable it in Netlify under **Project configuration > Identity**, then test on a deploy: it does not work with `npm run dev`.
+
+`/account` is checked on the server. To protect another page, copy its `getServerSideProps`.
 
 ## Next Steps
 
